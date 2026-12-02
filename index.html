@@ -1,0 +1,1875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07080c">
+  <meta name="color-scheme" content="dark">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Sound Booster">
+  <meta name="description" content="Offline car stereo sound booster. Add local songs, boost and EQ them, then play through a Bluetooth speaker already connected in phone settings.">
+  <title>Car Sound Stereo Sound Booster</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="data:image/png;base64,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">
+  <style>
+:root {
+  --bg: #07080c;
+  --panel: #121821;
+  --panel-2: #171e2a;
+  --line: #243044;
+  --text: #e8edf4;
+  --muted: #8b95a8;
+  --amber: #ffb020;
+  --amber-dim: #ffb02033;
+  --cyan: #3ee0c0;
+  --cyan-dim: #3ee0c026;
+  --danger: #ff5a5a;
+  --shadow: 0 12px 40px rgba(0, 0, 0, 0.35);
+  --radius: 18px;
+  --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  --pad: 16px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: var(--bg); color: var(--text); }
+body {
+  font-family: var(--font);
+  font-size: 15px;
+  line-height: 1.45;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, #1a1408 0%, transparent 50%),
+    radial-gradient(800px 500px at -10% 20%, #0a1c1a 0%, transparent 45%),
+    var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0);
+  white-space: nowrap; border: 0;
+}
+.app {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: calc(16px + env(safe-area-inset-top)) var(--pad) calc(32px + env(safe-area-inset-bottom));
+}
+.brand { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+.logo {
+  width: 80px; height: 80px;
+  border-radius: 22px;
+  background: #0b1018;
+  box-shadow: 0 0 0 1px var(--line), var(--shadow);
+  overflow: hidden;
+  flex: none;
+}
+.logo svg { width: 100%; height: 100%; display: block; }
+.logo-lg { width: 132px; height: 132px; border-radius: 32px; margin: 0 auto 10px; box-shadow: 0 0 0 1px var(--line), 0 16px 40px rgba(0,0,0,0.4); }
+.logo-xl { width: 176px; height: 176px; border-radius: 42px; box-shadow: 0 0 0 1px var(--line), 0 20px 50px rgba(0,0,0,0.5); }
+.eyebrow {
+  margin: 0;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 650;
+}
+h1 {
+  margin: 2px 0 0;
+  font-size: 22px;
+  font-weight: 750;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+h1 .h-booster { display: block; color: var(--amber); }
+.wordmark {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 750;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+.wordmark .h-booster { color: var(--amber); }
+.empty-brand { margin-bottom: 8px; }
+.drop-zone.has-track .empty-brand { display: none; }
+.drop-zone:not(.has-track) #viz { display: none; }
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  background:
+    radial-gradient(800px 500px at 50% 30%, #1a1408 0%, transparent 55%),
+    #07080c;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 16px;
+  opacity: 1;
+  transition: opacity 0.4s ease;
+}
+.splash.is-out { opacity: 0; pointer-events: none; }
+.splash[hidden] { display: none; }
+.route {
+  margin: 4px 0 0;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--cyan);
+}
+.card {
+  background: linear-gradient(180deg, var(--panel-2), var(--panel));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+}
+.card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+h2 {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.text-btn, .ghost-btn, .linkish {
+  font: inherit;
+  color: var(--cyan);
+  background: none;
+  border: 0;
+  padding: 6px 0;
+  cursor: pointer;
+  font-weight: 650;
+}
+.ghost-btn {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px 12px;
+  color: var(--text);
+  background: #0c1118;
+  white-space: nowrap;
+}
+.ghost-btn:hover, .text-btn:hover, .linkish:hover { color: var(--amber); }
+.linkish { padding: 0; display: inline; text-decoration: underline; }
+.sink-row { display: flex; gap: 8px; align-items: stretch; }
+select, input[type="range"] { font: inherit; }
+.sel-wrap { position: relative; flex: 1; min-width: 0; }
+.sel-wrap::after {
+  content: "";
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid #8b95a8;
+  border-bottom: 2px solid #8b95a8;
+  transform: translateY(-70%) rotate(45deg);
+  pointer-events: none;
+}
+select {
+  flex: 1;
+  appearance: none;
+  -webkit-appearance: none;
+  background: #0c1118;
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 36px 12px 12px;
+  min-height: 44px;
+  width: 100%;
+}
+select:focus, input[type="range"]:focus, button:focus-visible, summary:focus-visible, .drop-zone:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+.hint, .fallback, .lead, .foot p, .track-meta { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
+.fallback {
+  background: var(--cyan-dim);
+  color: var(--text);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-top: 0;
+}
+.bt-safe-hint {
+  background: var(--amber-dim);
+  color: var(--text);
+  border-radius: 12px;
+  padding: 10px 12px;
+  border: 1px solid #ffb02044;
+}
+.warn-hint {
+  background: #ff5a5a1a;
+  color: #ffd0d0;
+  border-radius: 12px;
+  padding: 10px 12px;
+  border: 1px solid #ff5a5a44;
+}
+.bt-help { margin-top: 10px; }
+.bt-help summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 650;
+  min-height: 44px;
+}
+.bt-help summary::-webkit-details-marker { display: none; }
+.bt-dot {
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 0 4px var(--cyan-dim), 0 0 10px var(--cyan);
+  flex: none;
+}
+.bt-help-body { padding: 0 2px 8px; }
+.bt-help-body ol { margin: 10px 0 0; padding-left: 20px; }
+.bt-help-body li { margin: 0 0 8px; }
+.drop-zone {
+  border: 1px dashed #334059;
+  border-radius: 14px;
+  padding: 12px 12px 8px;
+  background: #0a0e14;
+  text-align: center;
+}
+.drop-zone.drag { border-color: var(--amber); background: #16120a; }
+.track-title { margin: 0; font-size: 16px; font-weight: 650; letter-spacing: -0.02em; }
+#viz, #meter {
+  display: block;
+  width: 100%;
+}
+#viz { height: 64px; margin-top: 8px; }
+#meter { height: 36px; margin-top: 8px; }
+.transport {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 14px 0 8px;
+}
+.icon-btn, .play-btn {
+  border: 0;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+.icon-btn {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: #0c1118;
+  border: 1px solid var(--line);
+  color: var(--text);
+}
+.icon-btn svg, .play-btn svg { width: 22px; height: 22px; fill: currentColor; }
+.play-btn {
+  width: 72px; height: 72px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffd36a, var(--amber) 45%, #c47e00);
+  color: #1a1204;
+  box-shadow: 0 8px 24px #ffb02055;
+}
+.play-btn .icon-pause { display: none; }
+body.is-playing .play-btn .icon-play { display: none; }
+body.is-playing .play-btn .icon-pause { display: block; }
+.seek-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 10px;
+  align-items: center;
+}
+.time {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+  min-width: 36px;
+}
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: #2a3344;
+  outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: var(--text);
+  border: 3px solid var(--amber);
+  box-shadow: 0 0 0 3px #0006;
+  cursor: pointer;
+}
+input[type="range"]::-moz-range-thumb {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: var(--text);
+  border: 3px solid var(--amber);
+  cursor: pointer;
+}
+.playlist {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  max-height: 160px;
+  overflow: auto;
+}
+.playlist li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 6px;
+  border-top: 1px solid var(--line);
+  cursor: pointer;
+  font-size: 13px;
+}
+.playlist li.active { color: var(--amber); }
+.playlist .remove {
+  margin-left: auto;
+  color: var(--muted);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 6px;
+}
+.boost-readout {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+.boost-value {
+  font-size: 36px;
+  font-weight: 750;
+  letter-spacing: -0.05em;
+  font-variant-numeric: tabular-nums;
+}
+.leds { display: flex; gap: 6px; }
+.led {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid #334059;
+  color: #4a5568;
+  background: #0a0e14;
+}
+.led.on {
+  color: #1a1204;
+  background: var(--amber);
+  border-color: var(--amber);
+  box-shadow: 0 0 12px #ffb02088;
+}
+.led.clip.on {
+  color: #fff;
+  background: var(--danger);
+  border-color: var(--danger);
+  box-shadow: 0 0 12px #ff5a5a88;
+}
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--muted);
+  user-select: none;
+}
+.toggle input { accent-color: var(--amber); width: 18px; height: 18px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.chip {
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--text);
+  background: #0c1118;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 10px 12px;
+  cursor: pointer;
+  min-height: 44px;
+}
+.chip[aria-pressed="true"] {
+  background: var(--amber);
+  color: #1a1204;
+  border-color: var(--amber);
+}
+.chip.safe[aria-pressed="true"] {
+  background: var(--cyan);
+  border-color: var(--cyan);
+  color: #06241c;
+}
+.tone {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 16px;
+  margin-top: 8px;
+}
+.tone-ctl { display: flex; flex-direction: column; gap: 6px; }
+.tone-ctl label, .knob-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.tone-ctl .val { font-family: var(--mono); color: var(--text); font-weight: 500; }
+.eq {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 2px;
+  margin-top: 12px;
+  min-height: 170px;
+}
+.eq-band {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.eq-band input[type="range"] {
+  writing-mode: vertical-lr;
+  direction: rtl;
+  width: 6px;
+  height: 130px;
+  flex: none;
+}
+.eq-band label {
+  font-family: var(--mono);
+  font-size: 9px;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+.eq-band .db {
+  font-family: var(--mono);
+  font-size: 9px;
+  color: var(--text);
+}
+.foot { padding: 8px 4px 0; }
+.foot p { margin: 0; font-size: 12px; }
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+  .splash { display: none !important; }
+}
+
+  </style>
+</head>
+<body>
+  <div id="splash" class="splash" hidden>
+    <div class="logo logo-xl" aria-hidden="true">
+      <svg viewBox="0 0 512 512" role="img" aria-label="Car Sound Booster">
+
+          <rect rx="114" fill="#0b1018"/>
+          <rect x="14" y="14" width="484" height="484" rx="102" fill="none" stroke="#1c2533" stroke-width="4"/>
+          <rect x="28" y="28" width="456" height="456" rx="90" fill="#101720" opacity="0.55"/>
+    
+      <circle cx="256" cy="228" r="186" fill="none" stroke="#2a3648" stroke-width="6"/>
+      <circle cx="256" cy="228" r="170" fill="none" stroke="#3ee0c018" stroke-width="10"/>
+      <line x1="114.0" y1="310.0" x2="93.2" y2="322.0" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+      <line x1="93.3" y1="289.7" x2="82.1" y2="294.0" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="85.5" y1="262.8" x2="73.8" y2="265.2" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="82.1" y1="235.0" x2="70.2" y2="235.5" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="83.3" y1="207.0" x2="71.4" y2="205.6" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="98.5" y1="182.4" x2="75.4" y2="175.7" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+      <line x1="98.8" y1="153.4" x2="88.0" y2="148.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="112.8" y1="129.2" x2="102.9" y2="122.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="130.5" y1="107.5" x2="121.9" y2="99.2" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="151.5" y1="88.9" x2="144.3" y2="79.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="179.8" y1="82.8" x2="168.6" y2="61.5" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+      <line x1="200.9" y1="63.0" x2="197.1" y2="51.6" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="228.1" y1="56.3" x2="226.2" y2="44.4" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="256.0" y1="54.0" x2="256.0" y2="42.0" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="283.9" y1="56.3" x2="285.8" y2="44.4" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="307.9" y1="72.4" x2="315.5" y2="49.7" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+      <line x1="336.9" y1="73.9" x2="342.4" y2="63.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="360.5" y1="88.9" x2="367.7" y2="79.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="381.5" y1="107.5" x2="390.1" y2="99.2" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="399.2" y1="129.2" x2="409.1" y2="122.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="404.2" y1="157.7" x2="425.8" y2="147.4" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+      <line x1="423.1" y1="179.6" x2="434.7" y2="176.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="428.7" y1="207.0" x2="440.6" y2="205.6" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="429.9" y1="235.0" x2="441.8" y2="235.5" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="426.5" y1="262.8" x2="438.2" y2="265.2" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="409.3" y1="286.2" x2="431.8" y2="294.7" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+      <line x1="406.7" y1="315.0" x2="417.1" y2="321.0" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 96.3 286.1 A 170 170 0 0 1 415.7 169.9" fill="none" stroke="#3ee0c0" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+      <g transform="translate(236 228) scale(1.55)"><rect x="-78" y="-36" width="36" height="72" rx="12" fill="#ffb020"/>
+      <path d="M -44 -24 L 22 -58 L 22 58 L -44 24 Z" fill="#ffd36a"/>
+      <path d="M -32 -12 L 8 -28 L 8 28 L -32 12 Z" fill="#121821"/>
+      <circle cx="8" cy="0" r="11" fill="#3ee0c0"/>
+      <path d="M 30.3 -30.24 A 42 42 0 0 1 30.3 30.24" fill="none" stroke="#3ee0c0" stroke-width="7" stroke-linecap="round"/>
+      <path d="M 33.9 -47.519999999999996 A 66 66 0 0 1 33.9 47.519999999999996" fill="none" stroke="#3ee0c0" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 37.5 -64.8 A 90 90 0 0 1 37.5 64.8" fill="none" stroke="#3ee0c0" stroke-width="5" stroke-linecap="round"/></g>
+      <g transform="translate(0 36) scale(1)"><circle cx="214" cy="338" r="11" fill="#07080c" stroke="#ffb020" stroke-width="3"/>
+      <circle cx="296" cy="338" r="11" fill="#07080c" stroke="#ffb020" stroke-width="3"/>
+      <circle cx="214" cy="338" r="4.5" fill="#ffb020"/>
+      <circle cx="296" cy="338" r="4.5" fill="#ffb020"/>
+      <path d="M 188 332 C 188 320 198 314 212 314 L 228 314 L 242 296 C 248 288 264 288 274 296 L 292 314 L 318 314 C 330 314 334 324 334 332 L 334 338 L 188 338 Z" fill="#ffb020" opacity="0.95"/>
+      <path d="M 234 314 L 246 300 C 250 294 264 294 272 300 L 286 314 Z" fill="#0b1018"/>
+      <rect x="255" y="298" width="2.2" height="16" fill="#ffb020" opacity="0.7"/></g>
+      </svg>
+    </div>
+    <p class="wordmark">Car Sound <span class="h-booster">Booster</span></p>
+  </div>
+  <div class="app">
+    <header class="top">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 512 512" role="img" aria-label="Car Sound Booster">
+
+              <rect rx="114" fill="#0b1018"/>
+              <rect x="14" y="14" width="484" height="484" rx="102" fill="none" stroke="#1c2533" stroke-width="4"/>
+              <rect x="28" y="28" width="456" height="456" rx="90" fill="#101720" opacity="0.55"/>
+    
+          <circle cx="256" cy="228" r="186" fill="none" stroke="#2a3648" stroke-width="6"/>
+          <circle cx="256" cy="228" r="170" fill="none" stroke="#3ee0c018" stroke-width="10"/>
+          <line x1="114.0" y1="310.0" x2="93.2" y2="322.0" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+          <line x1="93.3" y1="289.7" x2="82.1" y2="294.0" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="85.5" y1="262.8" x2="73.8" y2="265.2" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="82.1" y1="235.0" x2="70.2" y2="235.5" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="83.3" y1="207.0" x2="71.4" y2="205.6" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="98.5" y1="182.4" x2="75.4" y2="175.7" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+          <line x1="98.8" y1="153.4" x2="88.0" y2="148.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="112.8" y1="129.2" x2="102.9" y2="122.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="130.5" y1="107.5" x2="121.9" y2="99.2" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="151.5" y1="88.9" x2="144.3" y2="79.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="179.8" y1="82.8" x2="168.6" y2="61.5" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+          <line x1="200.9" y1="63.0" x2="197.1" y2="51.6" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="228.1" y1="56.3" x2="226.2" y2="44.4" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="256.0" y1="54.0" x2="256.0" y2="42.0" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="283.9" y1="56.3" x2="285.8" y2="44.4" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="307.9" y1="72.4" x2="315.5" y2="49.7" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+          <line x1="336.9" y1="73.9" x2="342.4" y2="63.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="360.5" y1="88.9" x2="367.7" y2="79.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="381.5" y1="107.5" x2="390.1" y2="99.2" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="399.2" y1="129.2" x2="409.1" y2="122.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="404.2" y1="157.7" x2="425.8" y2="147.4" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+          <line x1="423.1" y1="179.6" x2="434.7" y2="176.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="428.7" y1="207.0" x2="440.6" y2="205.6" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="429.9" y1="235.0" x2="441.8" y2="235.5" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="426.5" y1="262.8" x2="438.2" y2="265.2" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="409.3" y1="286.2" x2="431.8" y2="294.7" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+          <line x1="406.7" y1="315.0" x2="417.1" y2="321.0" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M 96.3 286.1 A 170 170 0 0 1 415.7 169.9" fill="none" stroke="#3ee0c0" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+          <g transform="translate(236 228) scale(1.55)"><rect x="-78" y="-36" width="36" height="72" rx="12" fill="#ffb020"/>
+          <path d="M -44 -24 L 22 -58 L 22 58 L -44 24 Z" fill="#ffd36a"/>
+          <path d="M -32 -12 L 8 -28 L 8 28 L -32 12 Z" fill="#121821"/>
+          <circle cx="8" cy="0" r="11" fill="#3ee0c0"/>
+          <path d="M 30.3 -30.24 A 42 42 0 0 1 30.3 30.24" fill="none" stroke="#3ee0c0" stroke-width="7" stroke-linecap="round"/>
+          <path d="M 33.9 -47.519999999999996 A 66 66 0 0 1 33.9 47.519999999999996" fill="none" stroke="#3ee0c0" stroke-width="6" stroke-linecap="round"/>
+          <path d="M 37.5 -64.8 A 90 90 0 0 1 37.5 64.8" fill="none" stroke="#3ee0c0" stroke-width="5" stroke-linecap="round"/></g>
+          <g transform="translate(0 36) scale(1)"><circle cx="214" cy="338" r="11" fill="#07080c" stroke="#ffb020" stroke-width="3"/>
+          <circle cx="296" cy="338" r="11" fill="#07080c" stroke="#ffb020" stroke-width="3"/>
+          <circle cx="214" cy="338" r="4.5" fill="#ffb020"/>
+          <circle cx="296" cy="338" r="4.5" fill="#ffb020"/>
+          <path d="M 188 332 C 188 320 198 314 212 314 L 228 314 L 242 296 C 248 288 264 288 274 296 L 292 314 L 318 314 C 330 314 334 324 334 332 L 334 338 L 188 338 Z" fill="#ffb020" opacity="0.95"/>
+          <path d="M 234 314 L 246 300 C 250 294 264 294 272 300 L 286 314 Z" fill="#0b1018"/>
+          <rect x="255" y="298" width="2.2" height="16" fill="#ffb020" opacity="0.7"/></g>
+          </svg>
+        </div>
+        <div>
+          <p class="eyebrow">Offline</p>
+          <h1>Car Sound <span class="h-booster">Booster</span></h1>
+          <p class="route" id="routeLabel">Output: phone speaker</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="card output-card" aria-labelledby="outputHeading">
+      <div class="card-head">
+        <h2 id="outputHeading">Output device</h2>
+        <button type="button" class="text-btn" id="refreshDevicesBtn" hidden>Refresh</button>
+      </div>
+
+      <div id="sinkControls" hidden>
+        <label class="sr-only" for="sinkSelect">Choose where sound plays</label>
+        <div class="sink-row">
+          <div class="sel-wrap">
+            <select id="sinkSelect">
+              <option value="">Default output</option>
+            </select>
+          </div>
+          <button type="button" class="ghost-btn" id="pickSinkBtn" hidden>Choose speaker…</button>
+        </div>
+        <p class="hint" id="sinkHint"></p>
+      </div>
+
+      <p class="fallback" id="sinkFallback" hidden></p>
+
+      <details class="bt-help" id="btHelp">
+        <summary>
+          <span class="bt-dot" aria-hidden="true"></span>
+          Connect via Bluetooth
+        </summary>
+        <div class="bt-help-body">
+          <p class="lead">This app cannot pair Bluetooth by itself. Pair in your phone settings, then play here — the boosted audio goes through the connected speaker.</p>
+          <ol>
+            <li>Open <strong>Settings</strong> on your phone, then <strong>Bluetooth</strong>.</li>
+            <li>Pair and connect your car stereo or Bluetooth speaker. Wait until it says connected.</li>
+            <li>Return to this app and press Play. The boosted sound plays through that speaker.</li>
+            <li>If you see an <strong>Output device</strong> list (Chrome on Android or a computer), choose your car stereo or speaker there.</li>
+            <li>On iPhone, there is no speaker list inside the app. After you connect in Settings, iOS already sends this app’s sound to the Bluetooth speaker.</li>
+          </ol>
+        </div>
+      </details>
+    </section>
+
+    <section class="card player-card" aria-labelledby="playerHeading">
+      <div class="card-head">
+        <h2 id="playerHeading">Now playing</h2>
+        <button type="button" class="text-btn" id="addBtn">Add songs</button>
+        <input id="fileInput" type="file" accept="audio/*" multiple hidden>
+      </div>
+
+      <div id="dropZone" class="drop-zone" tabindex="0">
+        <div class="empty-brand" id="emptyBrand">
+          <div class="logo logo-lg" aria-hidden="true">
+          <svg viewBox="0 0 512 512" role="img" aria-label="Car Sound Booster">
+
+              <rect rx="114" fill="#0b1018"/>
+              <rect x="14" y="14" width="484" height="484" rx="102" fill="none" stroke="#1c2533" stroke-width="4"/>
+              <rect x="28" y="28" width="456" height="456" rx="90" fill="#101720" opacity="0.55"/>
+    
+          <circle cx="256" cy="228" r="186" fill="none" stroke="#2a3648" stroke-width="6"/>
+          <circle cx="256" cy="228" r="170" fill="none" stroke="#3ee0c018" stroke-width="10"/>
+          <line x1="114.0" y1="310.0" x2="93.2" y2="322.0" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+          <line x1="93.3" y1="289.7" x2="82.1" y2="294.0" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="85.5" y1="262.8" x2="73.8" y2="265.2" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="82.1" y1="235.0" x2="70.2" y2="235.5" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="83.3" y1="207.0" x2="71.4" y2="205.6" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="98.5" y1="182.4" x2="75.4" y2="175.7" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+          <line x1="98.8" y1="153.4" x2="88.0" y2="148.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="112.8" y1="129.2" x2="102.9" y2="122.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="130.5" y1="107.5" x2="121.9" y2="99.2" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="151.5" y1="88.9" x2="144.3" y2="79.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="179.8" y1="82.8" x2="168.6" y2="61.5" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+          <line x1="200.9" y1="63.0" x2="197.1" y2="51.6" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="228.1" y1="56.3" x2="226.2" y2="44.4" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="256.0" y1="54.0" x2="256.0" y2="42.0" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="283.9" y1="56.3" x2="285.8" y2="44.4" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="307.9" y1="72.4" x2="315.5" y2="49.7" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+          <line x1="336.9" y1="73.9" x2="342.4" y2="63.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="360.5" y1="88.9" x2="367.7" y2="79.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="381.5" y1="107.5" x2="390.1" y2="99.2" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="399.2" y1="129.2" x2="409.1" y2="122.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="404.2" y1="157.7" x2="425.8" y2="147.4" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+          <line x1="423.1" y1="179.6" x2="434.7" y2="176.3" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="428.7" y1="207.0" x2="440.6" y2="205.6" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="429.9" y1="235.0" x2="441.8" y2="235.5" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="426.5" y1="262.8" x2="438.2" y2="265.2" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="409.3" y1="286.2" x2="431.8" y2="294.7" stroke="#ffb020" stroke-width="3" stroke-linecap="round"/>
+          <line x1="406.7" y1="315.0" x2="417.1" y2="321.0" stroke="#8b95a8" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M 96.3 286.1 A 170 170 0 0 1 415.7 169.9" fill="none" stroke="#3ee0c0" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+          <g transform="translate(236 228) scale(1.55)"><rect x="-78" y="-36" width="36" height="72" rx="12" fill="#ffb020"/>
+          <path d="M -44 -24 L 22 -58 L 22 58 L -44 24 Z" fill="#ffd36a"/>
+          <path d="M -32 -12 L 8 -28 L 8 28 L -32 12 Z" fill="#121821"/>
+          <circle cx="8" cy="0" r="11" fill="#3ee0c0"/>
+          <path d="M 30.3 -30.24 A 42 42 0 0 1 30.3 30.24" fill="none" stroke="#3ee0c0" stroke-width="7" stroke-linecap="round"/>
+          <path d="M 33.9 -47.519999999999996 A 66 66 0 0 1 33.9 47.519999999999996" fill="none" stroke="#3ee0c0" stroke-width="6" stroke-linecap="round"/>
+          <path d="M 37.5 -64.8 A 90 90 0 0 1 37.5 64.8" fill="none" stroke="#3ee0c0" stroke-width="5" stroke-linecap="round"/></g>
+          <g transform="translate(0 36) scale(1)"><circle cx="214" cy="338" r="11" fill="#07080c" stroke="#ffb020" stroke-width="3"/>
+          <circle cx="296" cy="338" r="11" fill="#07080c" stroke="#ffb020" stroke-width="3"/>
+          <circle cx="214" cy="338" r="4.5" fill="#ffb020"/>
+          <circle cx="296" cy="338" r="4.5" fill="#ffb020"/>
+          <path d="M 188 332 C 188 320 198 314 212 314 L 228 314 L 242 296 C 248 288 264 288 274 296 L 292 314 L 318 314 C 330 314 334 324 334 332 L 334 338 L 188 338 Z" fill="#ffb020" opacity="0.95"/>
+          <path d="M 234 314 L 246 300 C 250 294 264 294 272 300 L 286 314 Z" fill="#0b1018"/>
+          <rect x="255" y="298" width="2.2" height="16" fill="#ffb020" opacity="0.7"/></g>
+          </svg>
+          </div>
+          <p class="wordmark">Car Sound <span class="h-booster">Booster</span></p>
+        </div>
+        <p id="trackTitle" class="track-title">Add a song to boost</p>
+        <p id="trackMeta" class="track-meta">Files stay on this device. Nothing is uploaded.</p>
+        <canvas id="viz" width="640" height="96" aria-hidden="true"></canvas>
+      </div>
+
+      <div class="transport">
+        <button type="button" class="icon-btn" id="prevBtn" aria-label="Previous track">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6v12h2V6H6zm3.5 6 8.5 6V6l-8.5 6z"/></svg>
+        </button>
+        <button type="button" class="play-btn" id="playBtn" aria-label="Play">
+          <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7L8 5z"/></svg>
+          <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6V5zm8 0h4v14h-4V5z"/></svg>
+        </button>
+        <button type="button" class="icon-btn" id="nextBtn" aria-label="Next track">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 6v12h2V6h-2zM5 18l8.5-6L5 6v12z"/></svg>
+        </button>
+      </div>
+
+      <div class="seek-row">
+        <span id="timeCur" class="time">0:00</span>
+        <input id="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Seek">
+        <span id="timeDur" class="time">0:00</span>
+      </div>
+
+      <ul id="playlist" class="playlist" hidden></ul>
+    </section>
+
+    <section class="card boost-card" aria-labelledby="boostHeading">
+      <div class="card-head">
+        <h2 id="boostHeading">Volume boost</h2>
+        <label class="toggle">
+          <input type="checkbox" id="limiterToggle" checked>
+          <span>Limiter on</span>
+        </label>
+      </div>
+
+      <div class="boost-readout">
+        <span id="boostValue" class="boost-value">125%</span>
+        <div class="leds">
+          <span id="limitLed" class="led" title="Limiter activity">LIMIT</span>
+          <span id="clipLed" class="led clip" title="Peak clip">CLIP</span>
+        </div>
+      </div>
+      <label class="sr-only" for="boostSlider">Volume boost</label>
+      <input id="boostSlider" type="range" min="100" max="300" value="125" step="5" aria-valuetext="125 percent">
+      <canvas id="meter" width="640" height="48" aria-label="Level meter"></canvas>
+
+      <p class="hint bt-safe-hint" id="btSafeHint">
+        <strong>Bluetooth Safe</strong> keeps bass and boost milder, with a limiter, so car speakers are less likely to crackle or distort.
+      </p>
+      <p class="hint warn-hint" id="hotHint" hidden>
+        High boost can distort on Bluetooth and car speakers. Try the <button type="button" class="linkish" id="applySafeBtn">Bluetooth Safe</button> preset.
+      </p>
+    </section>
+
+    <section class="card preset-card" aria-labelledby="presetHeading">
+      <h2 id="presetHeading">Presets</h2>
+      <div class="chips" id="presetChips" role="group" aria-label="Sound presets"></div>
+    </section>
+
+    <section class="card tone-card" aria-labelledby="toneHeading">
+      <h2 id="toneHeading">Tone, loudness &amp; surround</h2>
+      <div class="tone">
+        <div class="tone-ctl">
+          <div class="knob-head"><span>Bass</span><span class="val" id="bassVal">+1</span></div>
+          <label class="sr-only" for="bassSlider">Bass</label>
+          <input id="bassSlider" type="range" min="-12" max="12" value="1" step="1">
+        </div>
+        <div class="tone-ctl">
+          <div class="knob-head"><span>Treble</span><span class="val" id="trebleVal">-1</span></div>
+          <label class="sr-only" for="trebleSlider">Treble</label>
+          <input id="trebleSlider" type="range" min="-12" max="12" value="-1" step="1">
+        </div>
+        <div class="tone-ctl">
+          <div class="knob-head"><span>Loudness</span><span class="val" id="loudnessVal">15%</span></div>
+          <label class="sr-only" for="loudnessSlider">Loudness</label>
+          <input id="loudnessSlider" type="range" min="0" max="100" value="15" step="1">
+        </div>
+        <div class="tone-ctl">
+          <div class="knob-head"><span>3D surround</span><span class="val" id="widthVal">Stereo</span></div>
+          <label class="sr-only" for="widthSlider">Stereo width and 3D surround</label>
+          <input id="widthSlider" type="range" min="0" max="200" value="100" step="5">
+        </div>
+        <div class="tone-ctl" style="grid-column: 1 / -1">
+          <div class="knob-head"><span>Balance</span><span class="val" id="balanceVal">Center</span></div>
+          <label class="sr-only" for="balanceSlider">Left right balance</label>
+          <input id="balanceSlider" type="range" min="-100" max="100" value="0" step="1">
+        </div>
+      </div>
+    </section>
+
+    <section class="card eq-card" aria-labelledby="eqHeading">
+      <h2 id="eqHeading">10-band equalizer</h2>
+      <div class="eq" id="eqSliders"></div>
+    </section>
+
+    <footer class="foot">
+      <p>Works offline from a saved file. Pair your car stereo in phone Bluetooth settings, then play through this app. Web Bluetooth is not used — it cannot stream music.</p>
+    </footer>
+  </div>
+
+  <audio id="player" playsinline preload="metadata"></audio>
+  <script>
+(() => {
+  "use strict";
+
+  const EQ_BANDS = [
+    { key: "e31", label: "31", freq: 31 },
+    { key: "e62", label: "62", freq: 62 },
+    { key: "e125", label: "125", freq: 125 },
+    { key: "e250", label: "250", freq: 250 },
+    { key: "e500", label: "500", freq: 500 },
+    { key: "e1k", label: "1k", freq: 1000 },
+    { key: "e2k", label: "2k", freq: 2000 },
+    { key: "e4k", label: "4k", freq: 4000 },
+    { key: "e8k", label: "8k", freq: 8000 },
+    { key: "e16k", label: "16k", freq: 16000 }
+  ];
+
+  const ZERO_EQ = { e31: 0, e62: 0, e125: 0, e250: 0, e500: 0, e1k: 0, e2k: 0, e4k: 0, e8k: 0, e16k: 0 };
+
+  const PRESETS = {
+    flat: {
+      label: "Flat",
+      boost: 1,
+      limiter: true,
+      bass: 0,
+      treble: 0,
+      loudness: 0,
+      width: 1,
+      balance: 0,
+      eq: { ...ZERO_EQ }
+    },
+    bass: {
+      label: "Bass Boost",
+      boost: 1.5,
+      limiter: true,
+      bass: 4,
+      treble: -1,
+      loudness: 0,
+      width: 1,
+      balance: 0,
+      eq: { e31: 7, e62: 6, e125: 4, e250: 2, e500: 0, e1k: 0, e2k: 0, e4k: -1, e8k: -1, e16k: 0 }
+    },
+    treble: {
+      label: "Treble Boost",
+      boost: 1.3,
+      limiter: true,
+      bass: -1,
+      treble: 4,
+      loudness: 0,
+      width: 1,
+      balance: 0,
+      eq: { e31: -1, e62: 0, e125: 0, e250: 0, e500: 0, e1k: 1, e2k: 2, e4k: 4, e8k: 6, e16k: 5 }
+    },
+    vocal: {
+      label: "Vocal",
+      boost: 1.4,
+      limiter: true,
+      bass: -2,
+      treble: 1,
+      loudness: 10,
+      width: 1,
+      balance: 0,
+      eq: { e31: -3, e62: -2, e125: 0, e250: 2, e500: 3, e1k: 5, e2k: 4, e4k: 2, e8k: 1, e16k: 0 }
+    },
+    rock: {
+      label: "Rock",
+      boost: 1.6,
+      limiter: true,
+      bass: 2,
+      treble: 2,
+      loudness: 0,
+      width: 1.15,
+      balance: 0,
+      eq: { e31: 5, e62: 3, e125: 1, e250: 0, e500: -1, e1k: 1, e2k: 3, e4k: 4, e8k: 3, e16k: 2 }
+    },
+    club: {
+      label: "Club",
+      boost: 2,
+      limiter: true,
+      bass: 3,
+      treble: 2,
+      loudness: 0,
+      width: 1.3,
+      balance: 0,
+      eq: { e31: 7, e62: 5, e125: 2, e250: 0, e500: -2, e1k: 0, e2k: 2, e4k: 3, e8k: 4, e16k: 3 }
+    },
+    "night-drive": {
+      label: "Night Drive",
+      boost: 1.6,
+      limiter: true,
+      bass: 2,
+      treble: 2,
+      loudness: 20,
+      width: 1.2,
+      balance: 0,
+      eq: { e31: 4, e62: 3, e125: 2, e250: 1, e500: 0, e1k: 1, e2k: 2, e4k: 2, e8k: 3, e16k: 2 }
+    },
+    surround: {
+      label: "3D Surround",
+      boost: 1.4,
+      limiter: true,
+      bass: 1,
+      treble: 1,
+      loudness: 10,
+      width: 1.75,
+      balance: 0,
+      eq: { e31: 2, e62: 2, e125: 1, e250: 0, e500: 0, e1k: 1, e2k: 2, e4k: 2, e8k: 1, e16k: 0 }
+    },
+    "bluetooth-safe": {
+      label: "Bluetooth Safe",
+      boost: 1.25,
+      limiter: true,
+      bass: 1,
+      treble: -1,
+      loudness: 15,
+      width: 1,
+      balance: 0,
+      eq: { e31: 2, e62: 3, e125: 2, e250: 1, e500: 0, e1k: 1, e2k: 1, e4k: 1, e8k: 0, e16k: -2 }
+    }
+  };
+
+  // Fix club eq typo key e3k if I left it - I'll correct in a patch if needed
+
+  const STORAGE_KEY = "sound-booster-settings-v2";
+  const BT_SAFE_CAP = 1.5;
+  const BOOST_MIN = 1;
+  const BOOST_MAX = 3;
+  const SAFE_HINT = "<strong>Bluetooth Safe</strong> keeps bass and boost milder, with a limiter, so car speakers are less likely to crackle or distort.";
+
+  const el = {
+    routeLabel: document.getElementById("routeLabel"),
+    sinkControls: document.getElementById("sinkControls"),
+    sinkSelect: document.getElementById("sinkSelect"),
+    sinkHint: document.getElementById("sinkHint"),
+    sinkFallback: document.getElementById("sinkFallback"),
+    refreshDevicesBtn: document.getElementById("refreshDevicesBtn"),
+    pickSinkBtn: document.getElementById("pickSinkBtn"),
+    fileInput: document.getElementById("fileInput"),
+    addBtn: document.getElementById("addBtn"),
+    dropZone: document.getElementById("dropZone"),
+    trackTitle: document.getElementById("trackTitle"),
+    trackMeta: document.getElementById("trackMeta"),
+    viz: document.getElementById("viz"),
+    meter: document.getElementById("meter"),
+    playBtn: document.getElementById("playBtn"),
+    prevBtn: document.getElementById("prevBtn"),
+    nextBtn: document.getElementById("nextBtn"),
+    seek: document.getElementById("seek"),
+    timeCur: document.getElementById("timeCur"),
+    timeDur: document.getElementById("timeDur"),
+    playlist: document.getElementById("playlist"),
+    boostSlider: document.getElementById("boostSlider"),
+    boostValue: document.getElementById("boostValue"),
+    limiterToggle: document.getElementById("limiterToggle"),
+    limitLed: document.getElementById("limitLed"),
+    clipLed: document.getElementById("clipLed"),
+    btSafeHint: document.getElementById("btSafeHint"),
+    hotHint: document.getElementById("hotHint"),
+    applySafeBtn: document.getElementById("applySafeBtn"),
+    presetChips: document.getElementById("presetChips"),
+    eqSliders: document.getElementById("eqSliders"),
+    bassSlider: document.getElementById("bassSlider"),
+    bassVal: document.getElementById("bassVal"),
+    trebleSlider: document.getElementById("trebleSlider"),
+    trebleVal: document.getElementById("trebleVal"),
+    loudnessSlider: document.getElementById("loudnessSlider"),
+    loudnessVal: document.getElementById("loudnessVal"),
+    widthSlider: document.getElementById("widthSlider"),
+    widthVal: document.getElementById("widthVal"),
+    balanceSlider: document.getElementById("balanceSlider"),
+    balanceVal: document.getElementById("balanceVal"),
+    player: document.getElementById("player")
+  };
+
+  const state = {
+    tracks: [],
+    index: -1,
+    boost: 1.25,
+    preset: "bluetooth-safe",
+    eq: { ...PRESETS["bluetooth-safe"].eq },
+    bass: 1,
+    treble: -1,
+    loudness: 15,
+    width: 1,
+    balance: 0,
+    limiterOn: true,
+    sinkId: "",
+    sinkLabel: "",
+    sinkSupported: false,
+    seeking: false
+  };
+
+  let audioCtx = null;
+  let nodes = null;
+  let objectUrls = [];
+  let raf = 0;
+  let peakHold = 0;
+  let clipHoldUntil = 0;
+
+  function clamp(n, a, b) { return Math.min(b, Math.max(a, n)); }
+
+  function formatTime(sec) {
+    if (!Number.isFinite(sec) || sec < 0) return "0:00";
+    const s = Math.floor(sec % 60);
+    const m = Math.floor(sec / 60);
+    return m + ":" + String(s).padStart(2, "0");
+  }
+
+  function formatDb(v) {
+    const n = Number(v);
+    return (n > 0 ? "+" : "") + n.toFixed(0);
+  }
+
+  function widthLabel(w) {
+    if (w <= 0.05) return "Mono";
+    if (Math.abs(w - 1) < 0.05) return "Stereo";
+    if (w < 1) return "Narrow";
+    if (w < 1.45) return "Wide";
+    return "3D";
+  }
+
+  function balanceLabel(p) {
+    if (Math.abs(p) < 0.05) return "Center";
+    if (p < 0) return "L " + Math.round(Math.abs(p) * 100) + "%";
+    return "R " + Math.round(p * 100) + "%";
+  }
+
+  function sinkIdSupported() {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    const acOk = !!(AC && AC.prototype && typeof AC.prototype.setSinkId === "function");
+    const elOk = !!(HTMLMediaElement && typeof HTMLMediaElement.prototype.setSinkId === "function");
+    return acOk || elOk;
+  }
+
+  function currentCap() {
+    return state.preset === "bluetooth-safe" ? BT_SAFE_CAP : BOOST_MAX;
+  }
+
+  function isHotBoost() {
+    return state.boost > 1.6 && state.preset !== "bluetooth-safe";
+  }
+
+  function loadSettings() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      const data = JSON.parse(raw);
+      if (!data || typeof data !== "object") return;
+      if (typeof data.boost === "number") state.boost = clamp(data.boost, BOOST_MIN, BOOST_MAX);
+      if (data.preset && PRESETS[data.preset]) state.preset = data.preset;
+      if (data.eq && typeof data.eq === "object") {
+        for (const band of EQ_BANDS) {
+          if (typeof data.eq[band.key] === "number") state.eq[band.key] = clamp(data.eq[band.key], -12, 12);
+        }
+      }
+      ["bass", "treble"].forEach((k) => {
+        if (typeof data[k] === "number") state[k] = clamp(data[k], -12, 12);
+      });
+      if (typeof data.loudness === "number") state.loudness = clamp(data.loudness, 0, 100);
+      if (typeof data.width === "number") state.width = clamp(data.width, 0, 2);
+      if (typeof data.balance === "number") state.balance = clamp(data.balance, -1, 1);
+      if (typeof data.limiterOn === "boolean") state.limiterOn = data.limiterOn;
+      if (typeof data.sinkId === "string") state.sinkId = data.sinkId;
+    } catch (_err) {
+      /* storage blocked */
+    }
+  }
+
+  function saveSettings() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        boost: state.boost,
+        preset: state.preset,
+        eq: state.eq,
+        bass: state.bass,
+        treble: state.treble,
+        loudness: state.loudness,
+        width: state.width,
+        balance: state.balance,
+        limiterOn: state.limiterOn,
+        sinkId: state.sinkId
+      }));
+    } catch (_err) {
+      /* quota or private mode */
+    }
+  }
+
+  function createWidener(ctx) {
+    const input = ctx.createGain();
+    const splitter = ctx.createChannelSplitter(2);
+    const lToMid = ctx.createGain(); lToMid.gain.value = 0.5;
+    const rToMid = ctx.createGain(); rToMid.gain.value = 0.5;
+    const mid = ctx.createGain();
+    const lToSide = ctx.createGain(); lToSide.gain.value = 0.5;
+    const rToSide = ctx.createGain(); rToSide.gain.value = -0.5;
+    const side = ctx.createGain();
+    const sideDelay = ctx.createDelay(0.03);
+    sideDelay.delayTime.value = 0;
+    const midToL = ctx.createGain(); midToL.gain.value = 1;
+    const midToR = ctx.createGain(); midToR.gain.value = 1;
+    const sideToL = ctx.createGain(); sideToL.gain.value = 1;
+    const sideToR = ctx.createGain(); sideToR.gain.value = -1;
+    const leftSum = ctx.createGain();
+    const rightSum = ctx.createGain();
+    const leftBal = ctx.createGain();
+    const rightBal = ctx.createGain();
+    const merger = ctx.createChannelMerger(2);
+
+    input.connect(splitter);
+    splitter.connect(lToMid, 0);
+    splitter.connect(rToMid, 1);
+    lToMid.connect(mid);
+    rToMid.connect(mid);
+    splitter.connect(lToSide, 0);
+    splitter.connect(rToSide, 1);
+    lToSide.connect(side);
+    rToSide.connect(side);
+    side.connect(sideDelay);
+    mid.connect(midToL);
+    mid.connect(midToR);
+    sideDelay.connect(sideToL);
+    sideDelay.connect(sideToR);
+    midToL.connect(leftSum);
+    sideToL.connect(leftSum);
+    midToR.connect(rightSum);
+    sideToR.connect(rightSum);
+    leftSum.connect(leftBal);
+    rightSum.connect(rightBal);
+    leftBal.connect(merger, 0, 0);
+    rightBal.connect(merger, 0, 1);
+
+    return { input, mid, side, sideDelay, leftBal, rightBal, output: merger };
+  }
+
+  async function ensureGraph() {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) throw new Error("Web Audio is not supported in this browser.");
+    if (!audioCtx) {
+      audioCtx = new AC();
+      const source = audioCtx.createMediaElementSource(el.player);
+      const inputGain = audioCtx.createGain();
+      const bass = audioCtx.createBiquadFilter();
+      bass.type = "lowshelf";
+      bass.frequency.value = 100;
+      bass.gain.value = state.bass;
+      const treble = audioCtx.createBiquadFilter();
+      treble.type = "highshelf";
+      treble.frequency.value = 8000;
+      treble.gain.value = state.treble;
+      const loudBass = audioCtx.createBiquadFilter();
+      loudBass.type = "lowshelf";
+      loudBass.frequency.value = 80;
+      const loudTreble = audioCtx.createBiquadFilter();
+      loudTreble.type = "highshelf";
+      loudTreble.frequency.value = 10000;
+
+      const filters = {};
+      let prev = loudTreble;
+      source.connect(inputGain);
+      inputGain.connect(bass);
+      bass.connect(treble);
+      treble.connect(loudBass);
+      loudBass.connect(loudTreble);
+
+      for (const band of EQ_BANDS) {
+        const f = audioCtx.createBiquadFilter();
+        f.type = "peaking";
+        f.frequency.value = band.freq;
+        f.Q.value = 1.1;
+        f.gain.value = state.eq[band.key] || 0;
+        prev.connect(f);
+        prev = f;
+        filters[band.key] = f;
+      }
+
+      const stereo = createWidener(audioCtx);
+      prev.connect(stereo.input);
+
+      const compressor = audioCtx.createDynamicsCompressor();
+      compressor.threshold.value = -8;
+      compressor.knee.value = 8;
+      compressor.ratio.value = 12;
+      compressor.attack.value = 0.003;
+      compressor.release.value = 0.16;
+      const dry = audioCtx.createGain();
+      const wet = audioCtx.createGain();
+      const analyser = audioCtx.createAnalyser();
+      analyser.fftSize = 2048;
+      analyser.smoothingTimeConstant = 0.75;
+      const output = audioCtx.createGain();
+
+      stereo.output.connect(dry);
+      stereo.output.connect(compressor);
+      compressor.connect(wet);
+      dry.connect(output);
+      wet.connect(output);
+      output.connect(analyser);
+      analyser.connect(audioCtx.destination);
+
+      nodes = {
+        inputGain, bass, treble, loudBass, loudTreble, filters, stereo,
+        compressor, dry, wet, analyser, output
+      };
+      applyAllAudio();
+      await applySink(state.sinkId, { silent: true });
+    }
+    if (audioCtx.state === "suspended") await audioCtx.resume();
+    return audioCtx;
+  }
+
+  function applyBoost() {
+    state.boost = clamp(state.boost, BOOST_MIN, currentCap());
+    if (nodes) nodes.inputGain.gain.setTargetAtTime(state.boost, audioCtx.currentTime, 0.02);
+    el.boostSlider.max = String(Math.round(currentCap() * 100));
+    el.boostSlider.value = String(Math.round(state.boost * 100));
+    el.boostSlider.setAttribute("aria-valuetext", Math.round(state.boost * 100) + " percent");
+    el.boostValue.textContent = Math.round(state.boost * 100) + "%";
+    el.btSafeHint.hidden = state.preset !== "bluetooth-safe";
+    el.hotHint.hidden = !isHotBoost();
+    applyLoudness();
+  }
+
+  function applyTone() {
+    if (!nodes) return;
+    const t = audioCtx.currentTime;
+    nodes.bass.gain.setTargetAtTime(clamp(state.bass, -12, 12), t, 0.03);
+    nodes.treble.gain.setTargetAtTime(clamp(state.treble, -12, 12), t, 0.03);
+    el.bassSlider.value = String(state.bass);
+    el.trebleSlider.value = String(state.treble);
+    el.bassVal.textContent = formatDb(state.bass);
+    el.trebleVal.textContent = formatDb(state.treble);
+  }
+
+  function applyLoudness() {
+    if (el.loudnessSlider) {
+      el.loudnessSlider.value = String(state.loudness);
+      el.loudnessVal.textContent = Math.round(state.loudness) + "%";
+    }
+    if (!nodes) return;
+    const amount = clamp(state.loudness, 0, 100) / 100;
+    const volumeFactor = 1 - clamp((state.boost - 1) / 1.2, 0, 1) * 0.55;
+    const bassDb = amount * 8 * volumeFactor;
+    const trebleDb = amount * 4 * volumeFactor;
+    const t = audioCtx.currentTime;
+    nodes.loudBass.gain.setTargetAtTime(bassDb, t, 0.05);
+    nodes.loudTreble.gain.setTargetAtTime(trebleDb, t, 0.05);
+  }
+
+  function applyWidthBalance() {
+    if (el.widthSlider) {
+      el.widthSlider.value = String(Math.round(state.width * 100));
+      el.widthVal.textContent = widthLabel(state.width);
+    }
+    if (el.balanceSlider) {
+      el.balanceSlider.value = String(Math.round(state.balance * 100));
+      el.balanceVal.textContent = balanceLabel(state.balance);
+    }
+    if (!nodes) return;
+    const w = clamp(state.width, 0, 2);
+    const t = audioCtx.currentTime;
+    nodes.stereo.mid.gain.setTargetAtTime(1, t, 0.03);
+    nodes.stereo.side.gain.setTargetAtTime(w, t, 0.03);
+    const delay = w <= 1 ? 0 : (w - 1) * 0.012;
+    nodes.stereo.sideDelay.delayTime.setTargetAtTime(delay, t, 0.03);
+    const pan = clamp(state.balance, -1, 1);
+    const l = pan <= 0 ? 1 : 1 - pan;
+    const r = pan >= 0 ? 1 : 1 + pan;
+    nodes.stereo.leftBal.gain.setTargetAtTime(l, t, 0.03);
+    nodes.stereo.rightBal.gain.setTargetAtTime(r, t, 0.03);
+  }
+
+  function applyLimiter() {
+    if (!nodes) return;
+    const on = state.limiterOn ? 1 : 0;
+    const t = audioCtx.currentTime;
+    nodes.wet.gain.setTargetAtTime(on, t, 0.02);
+    nodes.dry.gain.setTargetAtTime(1 - on, t, 0.02);
+    const safe = state.preset === "bluetooth-safe";
+    nodes.compressor.threshold.setTargetAtTime(safe ? -8 : -6, t, 0.02);
+    nodes.compressor.ratio.setTargetAtTime(safe ? 14 : 10, t, 0.02);
+  }
+
+  function applyEq() {
+    if (!nodes) return;
+    const t = audioCtx.currentTime;
+    for (const band of EQ_BANDS) {
+      const val = clamp(state.eq[band.key] || 0, -12, 12);
+      nodes.filters[band.key].gain.setTargetAtTime(val, t, 0.03);
+    }
+  }
+
+  function applyAllAudio() {
+    applyBoost();
+    applyTone();
+    applyLoudness();
+    applyWidthBalance();
+    applyLimiter();
+    applyEq();
+  }
+
+  function applyPreset(id) {
+    const preset = PRESETS[id];
+    if (!preset) return;
+    state.preset = id;
+    state.eq = { ...ZERO_EQ, ...preset.eq };
+    state.bass = preset.bass;
+    state.treble = preset.treble;
+    state.loudness = preset.loudness;
+    state.width = preset.width;
+    state.balance = preset.balance;
+    state.limiterOn = preset.limiter;
+    state.boost = preset.boost;
+    el.limiterToggle.checked = state.limiterOn;
+    if (id === "bluetooth-safe") el.btSafeHint.innerHTML = SAFE_HINT;
+    applyAllAudio();
+    renderPresets();
+    renderEq();
+    saveSettings();
+  }
+
+  async function applySink(id, opts) {
+    const silent = opts && opts.silent;
+    const sink = id || "";
+    state.sinkId = sink;
+    try {
+      if (audioCtx && typeof audioCtx.setSinkId === "function") {
+        await audioCtx.setSinkId(sink);
+      }
+      if (typeof el.player.setSinkId === "function") {
+        await el.player.setSinkId(sink);
+      }
+      const opt = el.sinkSelect.selectedOptions[0];
+      state.sinkLabel = sink ? (opt ? opt.textContent : "Selected speaker") : "Default output";
+      updateRouteLabel();
+      saveSettings();
+      return true;
+    } catch (err) {
+      if (!silent) {
+        el.sinkHint.textContent = "Could not switch output. Try the default device, or connect the speaker in your system settings.";
+      }
+      console.warn("setSinkId failed", err);
+      return false;
+    }
+  }
+
+  function updateRouteLabel() {
+    if (!state.sinkSupported) {
+      el.routeLabel.textContent = "Output: phone or Bluetooth (system)";
+      return;
+    }
+    const name = state.sinkId ? (state.sinkLabel || "Selected speaker") : "Default output";
+    el.routeLabel.textContent = "Output: " + name;
+  }
+
+  function fallbackText() {
+    return "This browser has no in-app speaker list. It plays through your phone’s current output. Connect your car stereo or Bluetooth speaker in phone Settings, then press Play here — the boosted sound goes through it automatically.";
+  }
+
+  async function listOutputDevices() {
+    if (!navigator.mediaDevices || typeof navigator.mediaDevices.enumerateDevices !== "function") {
+      return [];
+    }
+    const devices = await navigator.mediaDevices.enumerateDevices();
+    return devices.filter((d) => d.kind === "audiooutput");
+  }
+
+  async function refreshDeviceList() {
+    if (!state.sinkSupported) return;
+    const current = el.sinkSelect.value || state.sinkId || "";
+    let outputs = [];
+    try {
+      outputs = await listOutputDevices();
+    } catch (err) {
+      el.sinkHint.textContent = "Could not list output devices. Check site permissions for this page.";
+      console.warn(err);
+      return;
+    }
+
+    const select = el.sinkSelect;
+    select.innerHTML = "";
+    const def = document.createElement("option");
+    def.value = "";
+    def.textContent = "Default output";
+    select.appendChild(def);
+    outputs.forEach((d, i) => {
+      const opt = document.createElement("option");
+      opt.value = d.deviceId;
+      opt.textContent = d.label || ("Speaker " + (i + 1));
+      select.appendChild(opt);
+    });
+
+    const stillThere = [...select.options].some((o) => o.value === current);
+    select.value = stillThere ? current : "";
+    if (current && !stillThere) {
+      await applySink("", { silent: true });
+    } else {
+      const opt = select.selectedOptions[0];
+      state.sinkLabel = opt ? opt.textContent : "";
+      updateRouteLabel();
+    }
+
+    const unlabeled = outputs.length && outputs.every((d) => !d.label);
+    const canPick = !el.pickSinkBtn.hidden;
+    if (!outputs.length) {
+      el.sinkHint.textContent = "No extra speakers listed yet. Connect a Bluetooth speaker, then tap Refresh. If nothing appears, the system default output is used.";
+    } else if (unlabeled && canPick) {
+      el.sinkHint.textContent = "Speakers found, but this browser hid their names. Pick one from the list, or use Choose speaker…";
+    } else if (unlabeled) {
+      el.sinkHint.textContent = "Speakers found, but this browser hid their names. You can still pick one from the list.";
+    } else {
+      el.sinkHint.textContent = "Pick your car stereo or Bluetooth speaker. If it is missing, connect it in system settings, then tap Refresh.";
+    }
+  }
+
+  function setupOutputUi() {
+    state.sinkSupported = sinkIdSupported();
+    if (state.sinkSupported) {
+      el.sinkControls.hidden = false;
+      el.refreshDevicesBtn.hidden = false;
+      el.sinkFallback.hidden = true;
+      if (navigator.mediaDevices && typeof navigator.mediaDevices.selectAudioOutput === "function") {
+        el.pickSinkBtn.hidden = false;
+      }
+      refreshDeviceList();
+    } else {
+      el.sinkControls.hidden = true;
+      el.refreshDevicesBtn.hidden = true;
+      el.sinkFallback.hidden = false;
+      el.sinkFallback.textContent = fallbackText();
+    }
+    updateRouteLabel();
+  }
+
+  function renderPresets() {
+    el.presetChips.innerHTML = "";
+    for (const [id, preset] of Object.entries(PRESETS)) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip" + (id === "bluetooth-safe" ? " safe" : "");
+      btn.textContent = preset.label;
+      btn.setAttribute("aria-pressed", id === state.preset ? "true" : "false");
+      btn.addEventListener("click", () => applyPreset(id));
+      el.presetChips.appendChild(btn);
+    }
+  }
+
+  function renderEq() {
+    el.eqSliders.innerHTML = "";
+    for (const band of EQ_BANDS) {
+      const wrap = document.createElement("div");
+      wrap.className = "eq-band";
+      const db = document.createElement("span");
+      db.className = "db";
+      const val = state.eq[band.key] || 0;
+      db.textContent = formatDb(val);
+      const input = document.createElement("input");
+      input.type = "range";
+      input.min = "-12";
+      input.max = "12";
+      input.step = "1";
+      input.value = String(val);
+      input.setAttribute("aria-label", band.label + " hertz gain");
+      input.addEventListener("input", () => {
+        state.eq[band.key] = Number(input.value);
+        db.textContent = formatDb(state.eq[band.key]);
+        applyEq();
+        saveSettings();
+      });
+      const label = document.createElement("label");
+      label.textContent = band.label;
+      wrap.append(db, input, label);
+      el.eqSliders.appendChild(wrap);
+    }
+  }
+
+  function renderPlaylist() {
+    if (!state.tracks.length) {
+      el.playlist.hidden = true;
+      el.playlist.innerHTML = "";
+      return;
+    }
+    el.playlist.hidden = false;
+    el.playlist.innerHTML = "";
+    state.tracks.forEach((track, i) => {
+      const li = document.createElement("li");
+      if (i === state.index) li.className = "active";
+      const name = document.createElement("span");
+      name.textContent = track.name;
+      const rm = document.createElement("button");
+      rm.type = "button";
+      rm.className = "remove";
+      rm.setAttribute("aria-label", "Remove " + track.name);
+      rm.textContent = "✕";
+      rm.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        removeTrack(i);
+      });
+      li.append(name, rm);
+      li.addEventListener("click", () => loadTrack(i, { autoplay: true }));
+      el.playlist.appendChild(li);
+    });
+  }
+
+  function addFiles(fileList) {
+    const files = [...fileList].filter((f) =>
+      (f.type && f.type.indexOf("audio/") === 0) ||
+      /\.(mp3|m4a|aac|wav|ogg|flac|opus)$/i.test(f.name)
+    );
+    if (!files.length) return;
+    for (const file of files) {
+      const url = URL.createObjectURL(file);
+      objectUrls.push(url);
+      state.tracks.push({ name: file.name.replace(/\.[^.]+$/, ""), url });
+    }
+    renderPlaylist();
+    if (state.index < 0) loadTrack(0, { autoplay: false });
+    el.trackMeta.textContent = state.tracks.length + (state.tracks.length === 1 ? " song on this device" : " songs on this device");
+  }
+
+  function removeTrack(i) {
+    const wasCurrent = i === state.index;
+    const track = state.tracks[i];
+    if (track) {
+      URL.revokeObjectURL(track.url);
+      objectUrls = objectUrls.filter((u) => u !== track.url);
+    }
+    state.tracks.splice(i, 1);
+    if (!state.tracks.length) {
+      el.player.pause();
+      el.player.removeAttribute("src");
+      el.player.load();
+      state.index = -1;
+      el.trackTitle.textContent = "Add a song to boost";
+      el.trackMeta.textContent = "Files stay on this device. Nothing is uploaded.";
+      document.body.classList.remove("is-playing");
+    } else if (wasCurrent) {
+      loadTrack(Math.min(i, state.tracks.length - 1), { autoplay: !el.player.paused });
+    } else if (i < state.index) {
+      state.index -= 1;
+    }
+    renderPlaylist();
+    updateEmptyState();
+  }
+
+  async function loadTrack(i, opts) {
+    const autoplay = opts && opts.autoplay;
+    const track = state.tracks[i];
+    if (!track) return;
+    state.index = i;
+    el.player.src = track.url;
+    el.trackTitle.textContent = track.name;
+    el.trackMeta.textContent = (i + 1) + " of " + state.tracks.length;
+    renderPlaylist();
+    updateEmptyState();
+    if (autoplay) {
+      try {
+        await ensureGraph();
+        await el.player.play();
+      } catch (err) {
+        console.warn("play failed", err);
+      }
+    }
+  }
+
+  function drawMeters() {
+    const viz = el.viz;
+    const meter = el.meter;
+    const vctx = viz.getContext("2d");
+    const mctx = meter.getContext("2d");
+
+    const sizeCanvas = (c) => {
+      const w = Math.max(1, Math.floor(c.clientWidth * (window.devicePixelRatio || 1)));
+      const h = Math.max(1, Math.floor(c.clientHeight * (window.devicePixelRatio || 1)));
+      if (c.width !== w || c.height !== h) {
+        c.width = w;
+        c.height = h;
+      }
+    };
+    sizeCanvas(viz);
+    sizeCanvas(meter);
+
+    vctx.clearRect(0, 0, viz.width, viz.height);
+    vctx.fillStyle = "#0a0e14";
+    vctx.fillRect(0, 0, viz.width, viz.height);
+    mctx.clearRect(0, 0, meter.width, meter.height);
+    mctx.fillStyle = "#0a0e14";
+    mctx.fillRect(0, 0, meter.width, meter.height);
+
+    let peak = 0;
+    let rms = 0;
+    if (nodes && nodes.analyser) {
+      const bins = nodes.analyser.frequencyBinCount;
+      const freq = new Uint8Array(bins);
+      const time = new Uint8Array(nodes.analyser.fftSize);
+      nodes.analyser.getByteFrequencyData(freq);
+      nodes.analyser.getByteTimeDomainData(time);
+
+      const bars = 32;
+      const barW = viz.width / bars;
+      for (let i = 0; i < bars; i++) {
+        const idx = Math.floor(i * bins / bars);
+        const v = freq[idx] / 255;
+        const h = Math.max(2, v * (viz.height - 6));
+        vctx.fillStyle = v > 0.85 ? "#ffb020" : "#3ee0c0";
+        vctx.globalAlpha = 0.35 + v * 0.65;
+        vctx.fillRect(i * barW + 2, viz.height - h, barW - 4, h);
+      }
+      vctx.globalAlpha = 1;
+
+      let sum = 0;
+      for (let i = 0; i < time.length; i++) {
+        const n = (time[i] - 128) / 128;
+        sum += n * n;
+        peak = Math.max(peak, Math.abs(n));
+      }
+      rms = Math.sqrt(sum / time.length);
+
+      const reduction = nodes.compressor.reduction || 0;
+      el.limitLed.classList.toggle("on", state.limiterOn && reduction < -1);
+    } else {
+      vctx.strokeStyle = "#243044";
+      vctx.beginPath();
+      vctx.moveTo(0, viz.height / 2);
+      vctx.lineTo(viz.width, viz.height / 2);
+      vctx.stroke();
+      el.limitLed.classList.remove("on");
+    }
+
+    peakHold = Math.max(peak, peakHold * 0.96);
+    if (peak >= 0.99) clipHoldUntil = performance.now() + 800;
+    const clipping = performance.now() < clipHoldUntil;
+    el.clipLed.classList.toggle("on", clipping);
+
+    const drawBar = (y, value, color) => {
+      const pad = 8 * (window.devicePixelRatio || 1);
+      const x = pad;
+      const w = meter.width - pad * 2;
+      const h = meter.height * 0.28;
+      mctx.fillStyle = "#2a3344";
+      mctx.fillRect(x, y, w, h);
+      const fill = clamp(value, 0, 1) * w;
+      mctx.fillStyle = value > 0.95 ? "#ff5a5a" : color;
+      mctx.fillRect(x, y, fill, h);
+    };
+    const row = meter.height / 3;
+    drawBar(row * 0.45, rms * 2.2, "#3ee0c0");
+    drawBar(row * 1.55, peakHold, "#ffb020");
+  }
+
+  function startViz() {
+    if (raf) return;
+    const loop = () => {
+      raf = requestAnimationFrame(loop);
+      drawMeters();
+    };
+    loop();
+  }
+
+  function bindEvents() {
+    el.addBtn.addEventListener("click", () => el.fileInput.click());
+    el.fileInput.addEventListener("change", () => {
+      addFiles(el.fileInput.files);
+      el.fileInput.value = "";
+    });
+
+    ["dragenter", "dragover"].forEach((type) => {
+      el.dropZone.addEventListener(type, (ev) => {
+        ev.preventDefault();
+        el.dropZone.classList.add("drag");
+      });
+    });
+    ["dragleave", "drop"].forEach((type) => {
+      el.dropZone.addEventListener(type, (ev) => {
+        ev.preventDefault();
+        el.dropZone.classList.remove("drag");
+      });
+    });
+    el.dropZone.addEventListener("drop", (ev) => {
+      if (ev.dataTransfer && ev.dataTransfer.files) addFiles(ev.dataTransfer.files);
+    });
+    el.dropZone.addEventListener("keydown", (ev) => {
+      if (ev.key === "Enter" || ev.key === " ") {
+        ev.preventDefault();
+        el.fileInput.click();
+      }
+    });
+
+    el.playBtn.addEventListener("click", async () => {
+      if (!state.tracks.length) {
+        el.fileInput.click();
+        return;
+      }
+      try {
+        await ensureGraph();
+        if (el.player.paused) await el.player.play();
+        else el.player.pause();
+      } catch (err) {
+        el.trackMeta.textContent = "Could not start audio. Tap Play again after adding a song.";
+        console.warn(err);
+      }
+    });
+
+    el.prevBtn.addEventListener("click", () => {
+      if (el.player.currentTime > 3) {
+        el.player.currentTime = 0;
+        return;
+      }
+      if (!state.tracks.length) return;
+      const next = state.index <= 0 ? state.tracks.length - 1 : state.index - 1;
+      loadTrack(next, { autoplay: true });
+    });
+    el.nextBtn.addEventListener("click", () => {
+      if (!state.tracks.length) return;
+      const next = (state.index + 1) % state.tracks.length;
+      loadTrack(next, { autoplay: true });
+    });
+
+    el.player.addEventListener("play", () => document.body.classList.add("is-playing"));
+    el.player.addEventListener("pause", () => document.body.classList.remove("is-playing"));
+    el.player.addEventListener("ended", () => {
+      if (state.tracks.length > 1) {
+        loadTrack((state.index + 1) % state.tracks.length, { autoplay: true });
+      } else {
+        document.body.classList.remove("is-playing");
+      }
+    });
+    el.player.addEventListener("timeupdate", () => {
+      if (state.seeking) return;
+      const d = el.player.duration;
+      el.timeCur.textContent = formatTime(el.player.currentTime);
+      el.timeDur.textContent = formatTime(d);
+      if (Number.isFinite(d) && d > 0) {
+        el.seek.value = String(Math.round((el.player.currentTime / d) * 1000));
+      }
+    });
+    el.player.addEventListener("loadedmetadata", () => {
+      el.timeDur.textContent = formatTime(el.player.duration);
+    });
+    el.seek.addEventListener("input", () => { state.seeking = true; });
+    el.seek.addEventListener("change", () => {
+      const d = el.player.duration;
+      if (Number.isFinite(d) && d > 0) {
+        el.player.currentTime = (Number(el.seek.value) / 1000) * d;
+      }
+      state.seeking = false;
+    });
+
+    el.boostSlider.addEventListener("input", () => {
+      state.boost = Number(el.boostSlider.value) / 100;
+      applyBoost();
+      saveSettings();
+    });
+    el.limiterToggle.addEventListener("change", () => {
+      if (state.preset === "bluetooth-safe" && !el.limiterToggle.checked) {
+        el.btSafeHint.innerHTML = "<strong>Limiter off.</strong> Bluetooth and car speakers can distort more easily without it. Turn it back on if you hear crackle.";
+      } else if (state.preset === "bluetooth-safe") {
+        el.btSafeHint.innerHTML = SAFE_HINT;
+      }
+      state.limiterOn = el.limiterToggle.checked;
+      applyLimiter();
+      saveSettings();
+    });
+    el.applySafeBtn.addEventListener("click", () => applyPreset("bluetooth-safe"));
+
+    el.bassSlider.addEventListener("input", () => {
+      state.bass = Number(el.bassSlider.value);
+      applyTone();
+      saveSettings();
+    });
+    el.trebleSlider.addEventListener("input", () => {
+      state.treble = Number(el.trebleSlider.value);
+      applyTone();
+      saveSettings();
+    });
+    el.loudnessSlider.addEventListener("input", () => {
+      state.loudness = Number(el.loudnessSlider.value);
+      applyLoudness();
+      saveSettings();
+    });
+    el.widthSlider.addEventListener("input", () => {
+      state.width = Number(el.widthSlider.value) / 100;
+      applyWidthBalance();
+      saveSettings();
+    });
+    el.balanceSlider.addEventListener("input", () => {
+      state.balance = Number(el.balanceSlider.value) / 100;
+      applyWidthBalance();
+      saveSettings();
+    });
+
+    el.sinkSelect.addEventListener("change", async () => {
+      await ensureGraph().catch(() => {});
+      await applySink(el.sinkSelect.value);
+    });
+    el.refreshDevicesBtn.addEventListener("click", () => { refreshDeviceList(); });
+    el.pickSinkBtn.addEventListener("click", async () => {
+      try {
+        await ensureGraph();
+        const device = await navigator.mediaDevices.selectAudioOutput();
+        if (device && device.deviceId) {
+          await refreshDeviceList();
+          if (![...el.sinkSelect.options].some((o) => o.value === device.deviceId)) {
+            const opt = document.createElement("option");
+            opt.value = device.deviceId;
+            opt.textContent = device.label || "Selected speaker";
+            el.sinkSelect.appendChild(opt);
+          }
+          el.sinkSelect.value = device.deviceId;
+          await applySink(device.deviceId);
+        }
+      } catch (err) {
+        if (err && err.name !== "NotAllowedError" && err.name !== "AbortError") {
+          el.sinkHint.textContent = "Could not open the speaker picker. Try the list above, or connect the speaker in system settings.";
+        }
+      }
+    });
+
+    if (navigator.mediaDevices && typeof navigator.mediaDevices.addEventListener === "function") {
+      navigator.mediaDevices.addEventListener("devicechange", () => { refreshDeviceList(); });
+    }
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") refreshDeviceList();
+    });
+  }
+
+  function updateEmptyState() {
+    el.dropZone.classList.toggle("has-track", state.index >= 0);
+  }
+
+  function showSplash() {
+    const splash = document.getElementById("splash");
+    if (!splash) return;
+    try {
+      if (sessionStorage.getItem("csb-splash") === "1") return;
+    } catch (_err) { /* storage blocked */ }
+    const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) return;
+    splash.hidden = false;
+    const hide = () => {
+      splash.classList.add("is-out");
+      setTimeout(() => {
+        splash.hidden = true;
+        splash.classList.remove("is-out");
+      }, 400);
+      try { sessionStorage.setItem("csb-splash", "1"); } catch (_err) { /* ignore */ }
+    };
+    splash.addEventListener("click", hide, { once: true });
+    setTimeout(hide, 1400);
+  }
+
+  function init() {
+    loadSettings();
+    if (state.preset === "bluetooth-safe" && state.boost > BT_SAFE_CAP) state.boost = BT_SAFE_CAP;
+    el.limiterToggle.checked = state.limiterOn;
+    renderPresets();
+    renderEq();
+    applyAllAudio();
+    setupOutputUi();
+    bindEvents();
+    startViz();
+    updateEmptyState();
+    showSplash();
+    if (typeof location !== "undefined" && location.protocol !== "file:" && "serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js").catch(function () {});
+    }
+    if (location.hash === "#bluetooth") {
+      document.getElementById("btHelp").open = true;
+    }
+  }
+
+  window.addEventListener("pagehide", () => {
+    objectUrls.forEach((u) => URL.revokeObjectURL(u));
+    objectUrls = [];
+  });
+
+  init();
+})();
+
+  </script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-const CACHE = "car-sound-booster-v1";
+const CACHE = "car-sound-booster-v2";
 const ASSETS = [
   "./",
   "./index.html",
